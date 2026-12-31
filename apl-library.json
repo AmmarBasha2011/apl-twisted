@@ -1,0 +1,20 @@
+{
+  "name": "twisted",
+  "package": "twisted",
+  "version": "1.0.0",
+  "title": "مكتبة twisted للغة APL",
+  "description": "مكتبة twisted للغة APL. كلمات عربية للغة APL تلف حزمة twisted.",
+  "entry": "twisted_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "twisted"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "twisted"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-twisted"
+}
